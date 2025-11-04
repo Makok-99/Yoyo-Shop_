@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoyo Shop | متجر يويو الأنيق</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="luxury-header">
+        <div class="container">
+            <h1 class="shop-title">Yoyo Shop</h1>
+            <nav class="main-nav">
+                <a href="#" id="home-link" class="active-link">الرئيسية</a>
+                <a href="#bouquets" id="bouquets-link" data-category="bouquet">البوكيهات</a>
+                <a href="#napkins" id="napkins-link" data-category="napkin">مناديل كتب الكتاب</a> 
+                <a href="#bags" id="bags-link" data-category="bag">شنط الهند لولي</a> 
+                <a href="#social-media" id="social-media-link" data-category="social">السوشيل ميديا</a> 
+            </nav>
+            <div class="header-icons">
+                <i class="fas fa-search header-icon" id="search-icon" data-icon="search"></i>
+                <i class="fas fa-heart header-icon" id="favorites-icon" data-icon="favorites"></i>
+                <i class="fas fa-shopping-bag header-icon" data-icon="cart"></i>
+            </div>
+        </div>
+    </header>
+    
+    <main id="main-content-area">
+
+        <div class="search-bar container hidden" id="global-search-bar">
+            <input type="text" id="search-input" placeholder="ابحث عن بوكيه، منديل، أو شنطة...">
+            <button id="execute-search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <section id="welcome-hero-section" class="welcome-hero">
+            <div class="container hero-content">
+                <div class="hero-text-box">
+                    <p class="hero-welcome-text">مرحباً بكم في</p>
+                    <h2 class="hero-shop-name">Yoyo Shop</h2>
+                    <p class="hero-tagline">
+                        "في **Yoyo Shop**، كل تفصيلة تحكي قصة حب! 💖 نصنع ذكريات. اكتشفي مجموعتنا الحصرية من البوكيهات ومناديل كتب الكتاب لتبقي أميرة اللحظة."
+                    </p>
+                    <div class="hero-contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> بني عبيد -كوبري البلد -شارع الويشي</p>
+                        <p><i class="fas fa-phone"></i> 01005513790</p>
+                    </div>
+                    <div class="hero-social-icons">
+                        <a href="https://www.facebook.com/groups/1063780558193777/?ref=share&mibextid=NSMWBT" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/aya11_6ahmed?igsh=d3R1MWZuemVvdWtx" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@ayaahmed667_14?_r=1&_t=ZS-911R9nsEgS8" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/01005513790" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    <button class="hero-button" onclick="window.location.hash='#bouquets'">تصفح البوكيهات</button>
+                </div>
+                <div class="hero-image-box">
+                    <img src="Screenshot 2025-10-31 024537.jpg" alt="صورة ترحيبية للمتجر" class="hero-main-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="products-view" class="shop-section container hidden">
+            <h2 id="products-heading" class="section-heading"></h2>
+            <div id="dynamic-content-area"></div> 
+            <div class="product-grid" id="product-grid">
+                </div>
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="product-modal-overlay">
+        <div class="product-modal" id="product-modal">
+            <button class="modal-close-btn" id="close-modal-btn"><i class="fas fa-times"></i></button>
+            
+            <div class="detail-content" id="modal-detail-content">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
